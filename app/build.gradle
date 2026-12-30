@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'com.mk.codemobile'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.mk.codemobile'
+        minSdk 26
+        targetSdk 36
+        versionCode 43
+        versionName '1.4.12'
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    packaging { resources { excludes += ['/META-INF/{AL2.0,LGPL2.1}'] } }
+}
+// Framework Android + Shizuku API oficial 13.1.5 (jars em app/libs/shizuku,
+// ver README la). Offline, APK leve.
+dependencies {
+    implementation files('libs/shizuku/shizuku-api-13.1.5.jar',
+            'libs/shizuku/shizuku-provider-13.1.5.jar',
+            'libs/shizuku/shizuku-shared-13.1.5.jar',
+            'libs/shizuku/shizuku-aidl-13.1.5.jar')
+}

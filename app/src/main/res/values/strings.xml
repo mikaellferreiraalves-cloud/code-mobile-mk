@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Code Mobile MK</string>
+    <string name="widget_desc">Atalhos: nova conversa, última conversa, último projeto e abrir o app.</string>
+    <string name="accessibility_desc">Testa somente o aplicativo que voce compilou no Code Mobile MK: abre o app, tira prints, le a tela e toca nos botoes dele para a IA conferir erros. Nao age em outros aplicativos.</string>
+</resources>

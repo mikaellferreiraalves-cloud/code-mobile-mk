@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        maven { url = uri("$rootDir/../monitor-velocidade-mk/local-maven") }
+        maven { url = uri("$rootDir/../camera-ia-mk/local-maven") }
+        maven { url = uri("$rootDir/../dolphy-mk/local-maven") }
+        google(); mavenCentral(); gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        maven { url = uri("$rootDir/../monitor-velocidade-mk/local-maven") }
+        maven { url = uri("$rootDir/../camera-ia-mk/local-maven") }
+        maven { url = uri("$rootDir/../dolphy-mk/local-maven") }
+        google(); mavenCentral()
+    }
+}
+rootProject.name = "CodeMobileMk"
+include ':app'
